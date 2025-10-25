@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Order Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <nav><a href="index.html">Home</a></nav>
+  
+  <aside class="nav-bar">
+    <ul>
+      <li><a href="pizza.html">🍕 Pizza Order Form</a></li>
+      <li><a href="shuttle.html">🚌 Shuttle Reservation</a></li>
+      <li><a href="url-parser.html">🔗 URL Parser</a></li>
+      <li><a href="map.html">🗺️ Google Maps Viewer</a></li>
+    </ul>
+  </aside>
+
+  <div class="container">
+    <h1>Pizza Order Form</h1>
+    <form id="pizzaForm">
+      <!-- Pizza Size -->
+      <label>Pizza Size:</label>
+      <select id="size" required>
+        <option value="">-- Select Size --</option>
+        <option value="Small">Small</option>
+        <option value="Medium">Medium</option>
+        <option value="Large">Large</option>
+      </select>
+
+      <!-- Toppings -->
+      <label for="">Toppings:</label>
+      <input type="checkbox" name="toppings" value="Pepperoni">Pepperoni<br>
+      <input type="checkbox" name="toppings" value="Mushrooms"> Mushrooms<br>
+      <input type="checkbox" name="toppings" value="Onions"> Onions<br>
+      <input type="checkbox" name="toppings" value="Olives"> Olives<br>
+
+      <!-- Crust Type -->
+      <label>Crust Type:</label>
+      <input type="radio" name="crust" value="Thin" required> Thin<br>
+      <input type="radio" name="crust" value="Thick"> Thick<br>
+      <input type="radio" name="crust" value="Stuffed"> Stuffed<br>
+
+      <!-- Payment Method -->
+      <label for="">Payment Method:</label>
+      <select id="payment" required>
+        <option value="">-- Select Payment Method --</option>
+        <option value="Cash">Cash</option>
+        <option value="Credit Card">Credit Card</option>
+        <option value="Online Transfer">Online Transfer</option>
+      </select>
+
+      <input type="submit" value="Submit Order">
+    </form>
+    
+    <div id="summary"></div>
+  </div>  
+</body>
+</html>

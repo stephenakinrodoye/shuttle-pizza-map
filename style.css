@@ -1,0 +1,44 @@
+body{
+  font-family: poppins, outfit;
+  margin: 1.875rem;
+  background: rgb(254, 254, 254);
+  display: flex;
+}
+
+form {
+  max-width: 62.25rem;
+  margin-bottom: 1.25rem;  
+}
+
+label {
+  display: block;
+  margin-top: 0.9375rem;
+  font-weight: bold;
+}
+
+input[type="submit"] {
+  margin-top: 1.25rem;
+  padding: 0.625rem 1.25rem;
+  background-color: rgb(255, 87, 34);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#summary {
+  margin-top: 1.25rem;
+  padding: 0.9375rem;
+  border: 0.0625rem solid rgb(204, 204, 204);
+  background-color: rgb(249, 249, 249);
+}
+
+.container {
+  width: 40vw;
+  margin-left: 5rem;
+}
+
+#map1, #map2 {
+  height: 18.75rem;
+  width: 100%;
+  margin-top: 1.25rem;
+}
